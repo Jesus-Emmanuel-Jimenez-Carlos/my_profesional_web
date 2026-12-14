@@ -18,9 +18,15 @@
         <div class="logo">JEJC<span>.</span></div>
 
         <div class="lang-switch" style="margin-left: auto; margin-right: 1.5rem; display: flex; gap: 0.5rem; align-items: center;">
-            <a href="es.html" style="color:var(--accent); text-decoration:none; font-weight:800; font-size: 0.95rem;">ES</a>
+            <a href="es.html" data-lang-toggle="es" title="Ver esta página en español" style="color:var(--accent); text-decoration:none; font-weight:800; font-size: 0.95rem;">ES</a>
             <span style="color:var(--text-muted);">|</span>
-            <a href="index.html" style="color:var(--text-muted); text-decoration:none; font-weight:600; font-size: 0.95rem;">EN</a>
+            <a href="index.html" data-lang-toggle="en" title="View this page in English" style="color:var(--text-muted); text-decoration:none; font-weight:600; font-size: 0.95rem;">EN</a>
+            <button class="lang-info-btn" type="button" aria-label="About the language switch">&#9432;</button>
+            <div class="lang-popover" role="dialog" aria-label="Language switch">
+                <button class="lang-popover-close" type="button" aria-label="Close">&times;</button>
+                <p><strong>Inglés o español, como prefieras.</strong> Puedes ver esta página en inglés o en español. Toca ES o EN cuando quieras para cambiar.</p>
+                <p><strong>English or Spanish — your choice.</strong> You can view this page in English or Spanish, as you prefer. Tap ES or EN at any time to switch.</p>
+            </div>
         </div>
 
         <button class="menu-btn" id="menu-btn"><i class='bx bx-menu'></i></button>
@@ -31,6 +37,7 @@
             <a href="#formacion">Formación</a>
             <a href="#habilidades">Habilidades</a>
             <a href="#proyectos">Proyectos</a>
+            <a href="#portafolio">Portafolio</a>
             <a href="#blog">Blog Técnico</a>
             <a href="#certificados">Certificados</a>
             <a href="#contacto">Contacto</a>
@@ -69,11 +76,400 @@
                     <i class='bx bxl-blogger'></i> <span>Mi Blog Externo</span>
                 </a>
             </div>
+            <div class="hero-field-strip">
+                <figure><img src="./assets/fotos/foto-torre-escalador.jpg" alt="Trabajo en torres de telecomunicaciones en Jalisco" loading="lazy"><figcaption>Torres de telecom</figcaption></figure>
+                <figure><img src="./assets/fotos/foto-atm-sayula.jpg" alt="Servicio en campo a cajeros Banorte" loading="lazy"><figcaption>Cajeros Banorte</figcaption></figure>
+                <figure><img src="./assets/fotos/foto-rack-blog.jpg" alt="Rack de centro de datos" loading="lazy"><figcaption>Centros de datos</figcaption></figure>
+                <figure><img src="./assets/fotos/foto-monitoreo-compucad.jpg" alt="Selfie en la estación de monitoreo de CompuCad" loading="lazy"><figcaption>Monitoreo — CompuCad</figcaption></figure>
+                <figure><img src="./assets/fotos/foto-datacenter-sertec.jpg" alt="Selfie en el centro de datos de SERTEC, entre racks" loading="lazy"><figcaption>Centro de datos — SERTEC</figcaption></figure>
+                <figure><img src="./assets/fotos/foto-certificado-azure-2019.jpg" alt="Con mi certificado de Microsoft Azure en Guadalajara" loading="lazy"><figcaption>Certificado Azure</figcaption></figure>
+                <figure><img src="./assets/fotos/foto-reconocimiento-tecnm-2019.jpg" alt="Recibiendo un reconocimiento en el TecNM Minatitlán" loading="lazy"><figcaption>Reconocimiento — TecNM</figcaption></figure>
+                <figure><img src="./assets/fotos/foto-selfie-chaleco-amarillo-2024.jpg" alt="En campo con chaleco de alta visibilidad" loading="lazy"><figcaption>Trabajo de campo</figcaption></figure>
+            </div>
         </div>
         <div class="hero-image-placeholder">
            <div class="hero-img-container">
                <img src="./assets/profile.jpeg" alt="Jesús Emmanuel Jiménez Carlos" class="profile-photo">
            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio carousel -->
+    <section id="portafolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Mi trabajo en <span>acción</span></h2>
+            <p class="section-subtitle" style="text-align: center; color: var(--text-muted); margin-bottom: 2.5rem; font-size: 1.1rem; max-width: 800px; margin-left: auto; margin-right: auto;">Este soy yo trabajando: campo, torres, centros de datos, nube y sistemas — da clic en cualquier tarjeta para abrir su destino (LinkedIn, el certificado, el repositorio o el video); usa la lupa de la tarjeta para ampliar su foto.</p>
+            <div class="carousel">
+                <div class="carousel-viewport">
+                    <div class="carousel-track">
+<article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver el reconocimiento completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-reconocimiento-tecnm-2019.jpg" alt="Reconocimiento — TecNM Minatitlán" loading="lazy"></div>
+                        <h3>Reconocimiento — TecNM Minatitlán</h3>
+                        <p>Yo, recibiendo un reconocimiento por mi desempeño en el Hackathon Cloud University 2019 en el TecNM Minatitlán.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver el reconocimiento completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-premiacion-tecnm-2019.jpg" alt="Ceremonia de premiación — TecNM Minatitlán" loading="lazy"></div>
+                        <h3>Ceremonia de premiación — TecNM Minatitlán</h3>
+                        <p>Yo, al centro-derecha con mi reconocimiento, en la ceremonia de premiación del TecNM Minatitlán, marzo de 2019.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" data-link-label="Verificar la certificación">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-certificado-azure-2019.jpg" alt="Certificado Microsoft Azure — Guadalajara" loading="lazy"></div>
+                        <h3>Certificado Microsoft Azure — Guadalajara</h3>
+                        <p>Yo, con mi certificado de logro de Microsoft Azure en Guadalajara, junio de 2019.</p>
+                        <a class="carousel-cta" href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" rel="noopener">Verificar la certificación &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-tecnm-2019.jpg" alt="Hackathon — TecNM Minatitlán" loading="lazy"></div>
+                        <h3>Hackathon — TecNM Minatitlán</h3>
+                        <p>Yo, en primera fila a la izquierda, arrodillado con mi certificado, en el Hackathon Cloud University 2019.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-equipo.jpg" alt="Equipo del hackathon — TecNM Minatitlán" loading="lazy"></div>
+                        <h3>Equipo del hackathon — TecNM Minatitlán</h3>
+                        <p>Mi equipo en el Cloud University Hackathon 2019: yo, en primera fila a la izquierda, con mis compañeros y nuestras playeras de AWS Partner Summit.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-escaleras-2019.jpg" alt="Equipo del hackathon, en las escaleras — TecNM Minatitlán" loading="lazy"></div>
+                        <h3>Equipo del hackathon, en las escaleras — TecNM Minatitlán</h3>
+                        <p>Mi equipo en el Cloud University Hackathon 2019, posando en las escaleras del auditorio con nuestras playeras de AWS Partner Summit.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-grupo-2019.jpg" alt="Foto grupal del hackathon — TecNM Minatitlán" loading="lazy"></div>
+                        <h3>Foto grupal del hackathon — TecNM Minatitlán</h3>
+                        <p>Todo el grupo en el Cloud University Hackathon 2019: participantes, mentores y organizadores en el TecNM Minatitlán.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-entrega-2019.jpg" alt="Entrega de reconocimientos — TecNM Minatitlán" loading="lazy"></div>
+                        <h3>Entrega de reconocimientos — TecNM Minatitlán</h3>
+                        <p>La entrega de reconocimientos del Cloud University Hackathon 2019: mis compañeros y yo recibiendo nuestros reconocimientos.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-entrega-grupo-2019.jpg" alt="Ganadores del hackathon — TecNM Minatitlán" loading="lazy"></div>
+                        <h3>Ganadores del hackathon — TecNM Minatitlán</h3>
+                        <p>Todos los equipos con sus reconocimientos al cierre del Cloud University Hackathon 2019, TecNM Minatitlán.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-auditorio-2019.jpg" alt="Público del hackathon — TecNM Minatitlán" loading="lazy"></div>
+                        <h3>Público del hackathon — TecNM Minatitlán</h3>
+                        <p>El público en el auditorio durante el Cloud University Hackathon 2019: laptops abiertas, todos trabajando.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-laptops-2019.jpg" alt="Programando codo a codo — Hackathon 2019" loading="lazy"></div>
+                        <h3>Programando codo a codo — Hackathon 2019</h3>
+                        <p>Dos participantes trabajando en sus laptops durante el Cloud University Hackathon 2019 en el TecNM Minatitlán.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-laptops2-2019.jpg" alt="Resolviendo el reto — Hackathon 2019" loading="lazy"></div>
+                        <h3>Resolviendo el reto — Hackathon 2019</h3>
+                        <p>Dos participantes discutiendo la solución en sus laptops durante el Cloud University Hackathon 2019.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-laptops3-2019.jpg" alt="Señalando el código — Hackathon 2019" loading="lazy"></div>
+                        <h3>Señalando el código — Hackathon 2019</h3>
+                        <p>Dos participantes revisando el código juntos durante el Cloud University Hackathon 2019.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-laptops4-2019.jpg" alt="Trabajo en equipo en el hackathon — Hackathon 2019" loading="lazy"></div>
+                        <h3>Trabajo en equipo en el hackathon — Hackathon 2019</h3>
+                        <p>Dos participantes compartiendo ideas durante el Cloud University Hackathon 2019 en el TecNM Minatitlán.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-escaleras2-2019.jpg" alt="Equipo del hackathon en el escenario — TecNM Minatitlán" loading="lazy"></div>
+                        <h3>Equipo del hackathon en el escenario — TecNM Minatitlán</h3>
+                        <p>Mi equipo de nuevo en las escaleras del auditorio, esta vez con el escenario en el encuadre: Cloud University Hackathon 2019.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/monitor_dashboard" data-link-label="Ver el trabajo en detalle">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-monitoreo-compucad.jpg" alt="Estación de monitoreo — CompuCad" loading="lazy"></div>
+                        <h3>Estación de monitoreo — CompuCad</h3>
+                        <p>Yo, en la estación de monitoreo remoto en CompuCad: tableros PRTG, alertas y centros de datos bajo vigilancia, día y noche.</p>
+                        <a class="carousel-cta" href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/monitor_dashboard" target="_blank" rel="noopener">Ver el trabajo en detalle &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://sites.google.com/view/jejcengineeringcomputer/network" data-link-label="Ver el trabajo en detalle">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-datacenter-sertec.jpg" alt="Centro de datos — Sertec" loading="lazy"></div>
+                        <h3>Centro de datos — Sertec</h3>
+                        <p>Yo, dentro del centro de datos en Sertec, entre racks y cableado estructurado, operando para American Express.</p>
+                        <a class="carousel-cta" href="https://sites.google.com/view/jejcengineeringcomputer/network" target="_blank" rel="noopener">Ver el trabajo en detalle &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/azure-ops-toolkit" data-link-label="Ver la solución en detalle">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-azure.svg" alt="Azure Ops Toolkit" loading="lazy"></span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="Azure Ops Toolkit" loading="lazy"></span></div>
+                        <h3>Azure Ops Toolkit</h3>
+                        <p>Automatización para administrar Azure: Entra ID, máquinas virtuales, Azure Virtual Desktop, monitoreo, respaldos y FinOps.</p>
+                        <a class="carousel-cta" href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/azure-ops-toolkit" target="_blank" rel="noopener">Ver la solución en detalle &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://sites.google.com/view/jejcengineeringcomputer/network" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-firewall-acayucan.jpg" alt="Centro de datos Sertec" loading="lazy"></div>
+                        <h3>Centro de datos Sertec</h3>
+                        <p>Firewalls Fortinet y cableado estructurado, operando para American Express.</p>
+                        <a class="carousel-cta" href="https://sites.google.com/view/jejcengineeringcomputer/network" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://youtu.be/zRBBo5-hhuI" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-atm-sayula.jpg" alt="Servicio de campo Banorte" loading="lazy"></div>
+                        <h3>Servicio de campo Banorte</h3>
+                        <p>Cajeros y sucursales en el sur de Veracruz: mantenimiento, red y CCTV, todo documentado.</p>
+                        <a class="carousel-cta" href="https://youtu.be/zRBBo5-hhuI" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-selfie-chaleco-amarillo-2024.jpg" alt="Trabajo de campo — en sitio" loading="lazy"></div>
+                        <h3>Trabajo de campo — en sitio</h3>
+                        <p>Yo, en campo con mi chaleco de seguridad y gorra: cada trabajo empieza en sitio, donde está el trabajo.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-selfie.jpg" alt="En campo — C5 Jalisco" loading="lazy"></div>
+                        <h3>En campo — C5 Jalisco</h3>
+                        <p>Yo, en campo en el C5 de Jalisco: casco puesto, listo para subir y mantener andando la red de cámaras del estado.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-tecnico-perfil.jpg" alt="Torres de telecomunicaciones — C5 Jalisco" loading="lazy"></div>
+                        <h3>Torres de telecomunicaciones — C5 Jalisco</h3>
+                        <p>Yo, trabajando en lo alto de las torres del sistema estatal de cámaras, manteniendo los enlaces de red en servicio.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-altura.jpg" alt="En lo alto de la torre — C5 Jalisco" loading="lazy"></div>
+                        <h3>En lo alto de la torre — C5 Jalisco</h3>
+                        <p>Yo, asegurado con arnés y línea de vida, trabajando la estructura de la torre y sus bandejas de cable.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-mantenimiento.jpg" alt="Mantenimiento de torres — C5 Jalisco" loading="lazy"></div>
+                        <h3>Mantenimiento de torres — C5 Jalisco</h3>
+                        <p>Yo, dando mantenimiento a la torre: antenas, alimentadores y bandejas de cable revisados uno por uno.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-escalando.jpg" alt="Subiendo la torre — C5 Jalisco" loading="lazy"></div>
+                        <h3>Subiendo la torre — C5 Jalisco</h3>
+                        <p>Yo, subiendo con arnés y línea de vida: cada ascenso se planea y se documenta.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-escalador.jpg" alt="Seguritech · C5 Jalisco" loading="lazy"></div>
+                        <h3>Seguritech · C5 Jalisco</h3>
+                        <p>Yo, en el equipo de torres del sistema estatal de cámaras: servidores, switches, routers y firewalls con 99%+ de disponibilidad.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-climb-espaldas.jpg" alt="Torres de telecomunicaciones — C5 Jalisco" loading="lazy"></div>
+                        <h3>Torres de telecomunicaciones — C5 Jalisco</h3>
+                        <p>Yo, subiendo la torre que lleva los enlaces de cámaras del C5 de Jalisco.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-trabajo.jpg" alt="Trabajo en torre — C5 Jalisco" loading="lazy"></div>
+                        <h3>Trabajo en torre — C5 Jalisco</h3>
+                        <p>Yo, trabajando la estructura de la torre con arnés y línea de vida.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-coordinando.jpg" alt="Coordinando en campo — C5 Jalisco" loading="lazy"></div>
+                        <h3>Coordinando en campo — C5 Jalisco</h3>
+                        <p>Yo, coordinando al equipo en campo antes de la subida: primero la charla de seguridad, luego el trabajo.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-preparando.jpg" alt="Preparando la subida — C5 Jalisco" loading="lazy"></div>
+                        <h3>Preparando la subida — C5 Jalisco</h3>
+                        <p>Yo, preparando el arnés y el casco con el equipo antes de subir.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-base-125016.jpg" alt="En la base de la torre — C5 Jalisco" loading="lazy"></div>
+                        <h3>En la base de la torre — C5 Jalisco</h3>
+                        <p>Yo, al pie de la torre, con el arnés puesto y listo para subir.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-escalera-125054.jpg" alt="En la escalera — C5 Jalisco" loading="lazy"></div>
+                        <h3>En la escalera — C5 Jalisco</h3>
+                        <p>Yo, en la escalera de la torre con arnés y línea de vida.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-estructura-125135.jpg" alt="Trabajando la estructura — C5 Jalisco" loading="lazy"></div>
+                        <h3>Trabajando la estructura — C5 Jalisco</h3>
+                        <p>Yo, trabajando la estructura de la torre, asegurado en altura.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-desde-abajo-125147.jpg" alt="La torre desde abajo — C5 Jalisco" loading="lazy"></div>
+                        <h3>La torre desde abajo — C5 Jalisco</h3>
+                        <p>Yo, subiendo la torre que lleva los enlaces de cámaras del C5 estatal.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torre-torre-125200.jpg" alt="Subiendo la torre — C5 Jalisco" loading="lazy"></div>
+                        <h3>Subiendo la torre — C5 Jalisco</h3>
+                        <p>Yo, en lo alto de la torre: antenas, alimentadores y charolas de cable.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-torres-antenas.jpg" alt="Torres de telecomunicaciones — Jalisco" loading="lazy"></div>
+                        <h3>Torres de telecomunicaciones — Jalisco</h3>
+                        <p>Las torres que llevan la red estatal de cámaras: antenas, alimentadores y enlaces, con mantenimiento del equipo.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-pos-pizzahut.jpg" alt="Servicio de campo Pizza Hut" loading="lazy"></div>
+                        <h3>Servicio de campo Pizza Hut</h3>
+                        <p>Terminales POS, red y CCTV en restaurantes Pizza Hut de la región.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-rack-pizzahut.jpg" alt="Rack de red — Pizza Hut" loading="lazy"></div>
+                        <h3>Rack de red — Pizza Hut</h3>
+                        <p>Switches, cableado y conectividad manteniendo en línea los sistemas del restaurante.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-reparacion-laptop.jpg" alt="Reparación de hardware — Pizza Hut" loading="lazy"></div>
+                        <h3>Reparación de hardware — Pizza Hut</h3>
+                        <p>PC abiertas, diagnosticadas y reparadas en sitio: trabajo a nivel de tarjeta, bien hecho.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver el trabajo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-tester-cable.jpg" alt="Trabajo de campo, bien hecho" loading="lazy"></div>
+                        <h3>Trabajo de campo, bien hecho</h3>
+                        <p>Cada cable probado antes de cerrar el trabajo: sin adivinanzas, todo documentado.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver el trabajo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.youtube.com/@JesusEmmanuelJC" data-link-label="Ver la solución en detalle">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-rack-acayucan.jpg" alt="Firewall y red — Acayucan" loading="lazy"></div>
+                        <h3>Firewall y red — Acayucan</h3>
+                        <p>Firewall Fortinet y cableado de red, instalado y probado en sitio en Acayucan.</p>
+                        <a class="carousel-cta" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Ver la solución en detalle &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://sites.google.com/view/jejcengineeringcomputer/inicio" data-link-label="Ver más detalles">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-gabinete-equipo.jpg" alt="Gabinete de equipos — UPS y red" loading="lazy"></div>
+                        <h3>Gabinete de equipos — UPS y red</h3>
+                        <p>Gabinete de equipos de TI: UPS, unidad terminal de red y cableado estructurado, manteniendo la operación en marcha.</p>
+                        <a class="carousel-cta" href="https://sites.google.com/view/jejcengineeringcomputer/inicio" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://solucionesencomputacionyti.blogspot.com" data-link-label="Leer el artículo completo">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-rack-blog.jpg" alt="Rack de centro de datos y monitoreo" loading="lazy"></div>
+                        <h3>Rack de centro de datos y monitoreo</h3>
+                        <p>Rack y pantalla de monitoreo en el centro de datos: todo vigilado, todo documentado.</p>
+                        <a class="carousel-cta" href="https://solucionesencomputacionyti.blogspot.com" target="_blank" rel="noopener">Leer el artículo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/auraclinic" data-link-label="Ver la solución en detalle">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-javascript.png" alt="AuraClinic" loading="lazy"></span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="AuraClinic" loading="lazy"></span></div>
+                        <h3>AuraClinic</h3>
+                        <p>SaaS en la nube para administrar consultorios: agenda, expediente electrónico y facturación, en JavaScript puro.</p>
+                        <a class="carousel-cta" href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/auraclinic" target="_blank" rel="noopener">Ver la solución en detalle &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://jesus-emmanuel-jimenez-carlos.github.io/generador-plantillas-tuberias/" data-link-label="Probar la herramienta en vivo">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-javascript.png" alt="Generador de plantillas de tuberías" loading="lazy"></span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="Generador de plantillas de tuberías" loading="lazy"></span></div>
+                        <h3>Generador de plantillas de tuberías</h3>
+                        <p>Herramienta gratuita que se usa en campo: plantillas boca de pescado impresas 1:1 en hoja carta.</p>
+                        <a class="carousel-cta" href="https://jesus-emmanuel-jimenez-carlos.github.io/generador-plantillas-tuberias/" target="_blank" rel="noopener">Probar la herramienta en vivo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/jc-consultoria-landing" data-link-label="Ver el proyecto completo">
+                        <div class="carousel-media logo-strip"><span class="mono">JC</span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="Diseño web: JC Consultoría de TI" loading="lazy"></span></div>
+                        <h3>Diseño web: JC Consultoría de TI</h3>
+                        <p>Página institucional con cotizador interactivo, diseñada y construida por mí.</p>
+                        <a class="carousel-cta" href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/jc-consultoria-landing" target="_blank" rel="noopener">Ver el proyecto completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/booking-core-api" data-link-label="Ver el proyecto completo">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-java.svg" alt="Booking Core API" loading="lazy"></span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="Booking Core API" loading="lazy"></span></div>
+                        <h3>Booking Core API</h3>
+                        <p>Un motor de reservaciones en Java, publicado en GitHub.</p>
+                        <a class="carousel-cta" href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/booking-core-api" target="_blank" rel="noopener">Ver el proyecto completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/abarrotes-pos" data-link-label="Ver el proyecto completo">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-java.svg" alt="Abarrotes POS" loading="lazy"></span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="Abarrotes POS" loading="lazy"></span></div>
+                        <h3>Abarrotes POS</h3>
+                        <p>Un sistema de punto de venta para tiendas de abarrotes, hecho en Java.</p>
+                        <a class="carousel-cta" href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/abarrotes-pos" target="_blank" rel="noopener">Ver el proyecto completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/monitor_dashboard" data-link-label="Ver la solución en detalle">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-python.svg" alt="Tablero de monitoreo" loading="lazy"></span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="Tablero de monitoreo" loading="lazy"></span></div>
+                        <h3>Tablero de monitoreo</h3>
+                        <p>Tablero de monitoreo de clima y finanzas en tiempo real en Python: Streamlit, Plotly, SQLAlchemy y yfinance.</p>
+                        <a class="carousel-cta" href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/monitor_dashboard" target="_blank" rel="noopener">Ver la solución en detalle &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/simulador-eclipses" data-link-label="Ver el proyecto completo">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-javascript.png" alt="Simulador de eclipses" loading="lazy"></span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="Simulador de eclipses" loading="lazy"></span></div>
+                        <h3>Simulador de eclipses</h3>
+                        <p>Un simulador de eclipses: dinámica orbital y eclipses astronómicos, hecho en JavaScript con HTML5 Canvas puro.</p>
+                        <a class="carousel-cta" href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/simulador-eclipses" target="_blank" rel="noopener">Ver el proyecto completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/bash-backup-automation" data-link-label="Ver la solución en detalle">
+                        <div class="carousel-media logo-strip"><span class="mono">Bash</span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="Automatización de respaldos — Bash" loading="lazy"></span></div>
+                        <h3>Automatización de respaldos — Bash</h3>
+                        <p>Automatización de respaldos críticos en Bash, con rotación de archivos y registro de eventos.</p>
+                        <a class="carousel-cta" href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/bash-backup-automation" target="_blank" rel="noopener">Ver la solución en detalle &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos?tab=repositories" data-link-label="Ver más detalles">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-compucad.svg" alt="CompuCad — monitoreo remoto" loading="lazy"></span><span class="logo-chip"><img src="./assets/logos/logo-prtg.svg" alt="CompuCad — monitoreo remoto" loading="lazy"></span></div>
+                        <h3>CompuCad — monitoreo remoto</h3>
+                        <p>Monitoreo remoto de centros de datos: PRTG, Veeam y VMware, vigilando la infraestructura de los clientes todo el día.</p>
+                        <a class="carousel-cta" href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos?tab=repositories" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos?tab=repositories" data-link-label="Ver más detalles">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-odoo.svg" alt="ERP Odoo" loading="lazy"></span></div>
+                        <h3>ERP Odoo</h3>
+                        <p>ERP Odoo, administrado y migrado de v12 a v16: nuevas funciones, capacitación de usuarios y resolución de incidentes.</p>
+                        <a class="carousel-cta" href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos?tab=repositories" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://solucionesencomputacionyti.blogspot.com/2026/12/tu-correo-es-la-puerta-de-tu-empresa.html" data-link-label="Leer el artículo completo">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-microsoft365.svg" alt="Microsoft 365" loading="lazy"></span><span class="logo-chip"><img src="./assets/logos/logo-microsoft.svg" alt="Microsoft 365" loading="lazy"></span></div>
+                        <h3>Microsoft 365</h3>
+                        <p>Administración de Microsoft 365: Exchange, SharePoint, OneDrive y Entra ID para pequeñas y medianas empresas.</p>
+                        <a class="carousel-cta" href="https://solucionesencomputacionyti.blogspot.com/2026/12/tu-correo-es-la-puerta-de-tu-empresa.html" target="_blank" rel="noopener">Leer el artículo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://youtu.be/n3-AdrIPr2k" data-link-label="Ver el video de fibra">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-cisco.svg" alt="Redes" loading="lazy"></span><span class="logo-chip"><img src="./assets/logos/logo-fortinet.svg" alt="Redes" loading="lazy"></span></div>
+                        <h3>Redes</h3>
+                        <p>Redes: switching, routing, fibra óptica, VLANs, DHCP y DNS con Cisco y Fortinet.</p>
+                        <a class="carousel-cta" href="https://youtu.be/n3-AdrIPr2k" target="_blank" rel="noopener">Ver el video de fibra &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://solucionesencomputacionyti.blogspot.com/2026/12/la-regla-3-2-1-de-respaldos-como.html" data-link-label="Leer el artículo completo">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-prtg.svg" alt="Monitoreo y respaldo" loading="lazy"></span><span class="logo-chip"><img src="./assets/logos/logo-veeam.svg" alt="Monitoreo y respaldo" loading="lazy"></span></div>
+                        <h3>Monitoreo y respaldo</h3>
+                        <p>Monitoreo y respaldo: PRTG, Zabbix, Veeam y Azure Monitor, con planes de recuperación ante desastres.</p>
+                        <a class="carousel-cta" href="https://solucionesencomputacionyti.blogspot.com/2026/12/la-regla-3-2-1-de-respaldos-como.html" target="_blank" rel="noopener">Leer el artículo completo &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" data-link-label="Verificar en Credly">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/badge-az900.png" alt="Certificaciones Microsoft" loading="lazy"></span><span class="logo-chip"><img src="./assets/logos/badge-ai900.png" alt="Certificaciones Microsoft" loading="lazy"></span></div>
+                        <h3>Certificaciones Microsoft</h3>
+                        <p>5 certificaciones Microsoft: AZ-900, AI-900, DP-900, MS-900 y SC-900 — Azure, IA, datos, 365 y seguridad.</p>
+                        <a class="carousel-cta" href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" rel="noopener">Verificar en Credly &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://www.linkedin.com/company/143907052" data-link-label="Ver más detalles">
+                        <div class="carousel-media logo-strip"><span class="logo-chip logo-chip-dark"><img src="./assets/logos/logo-icemexico.png" alt="Diplomado ICEMéxico" loading="lazy"></span></div>
+                        <h3>Diplomado ICEMéxico</h3>
+                        <p>Diplomado en Consultoría y Certificación (EC0217.01 y EC0366) — estándares de consultoría para servicios profesionales.</p>
+                        <a class="carousel-cta" href="https://www.linkedin.com/company/143907052" target="_blank" rel="noopener">Ver más detalles &rarr;</a>
+                    </article>
+<article class="carousel-slide" data-href="https://sites.google.com/view/jejcengineeringcomputer/inicio" data-link-label="Ver más en GitHub">
+                        <div class="carousel-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="Más proyectos y detalles" loading="lazy"></span></div>
+                        <h3>Más proyectos y detalles</h3>
+                        <p>Hackathon, Screen Connection, Plotting Trace, mejoras Sertec, tutoriales de CCTV y más.</p>
+                        <a class="carousel-cta" href="https://sites.google.com/view/jejcengineeringcomputer/inicio" target="_blank" rel="noopener">Ver más en GitHub &rarr;</a>
+                    </article>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-arrow carousel-prev" type="button" aria-label="Lámina anterior">&#8249;</button>
+                    <span class="carousel-count">1 / 60</span>
+                    <button class="carousel-arrow carousel-next" type="button" aria-label="Lámina siguiente">&#8250;</button>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -99,6 +495,15 @@
                     </div>
                 </div>
             </div>
+        <div class="profile-field-strip">
+            <figure><img src="./assets/fotos/foto-torre-climb-espaldas.jpg" alt="Trabajando en una torre de telecomunicaciones en Jalisco" loading="lazy"><figcaption>En la torre — C5 Jalisco</figcaption></figure>
+            <figure><img src="./assets/fotos/foto-torre-trabajo.jpg" alt="Trabajo en torres de telecomunicaciones en Jalisco" loading="lazy"><figcaption>Torres de telecomunicaciones — Jalisco</figcaption></figure>
+            <figure><img src="./assets/fotos/foto-tester-cable.jpg" alt="Probando un cable de red con un probador" loading="lazy"><figcaption>Probando cada cable — Acayucan</figcaption></figure>
+        </div>
+        <div class="profile-personal" style="display:flex;gap:1.25rem;align-items:center;margin-top:2rem;flex-wrap:wrap;">
+            <figure style="margin:0;max-width:220px;"><img src="./assets/fotos/foto-chapala-2025.jpg" alt="Jesús Emmanuel en Chapala, Jalisco" loading="lazy" style="width:100%;border-radius:.75rem;border:1px solid var(--border-color);display:block;"><figcaption style="font-size:.85rem;color:var(--text-muted);margin-top:.35rem;">Chapala, Jalisco — abril de 2025</figcaption></figure>
+            <p style="flex:1;min-width:220px;">Un poco más sobre mí: esta foto fue tomada en Chapala, Jalisco, en abril de 2025.</p>
+        </div>
         </div>
     </section>
 
@@ -109,6 +514,8 @@
             <h2 class="section-title">Trayectoria <span>Profesional</span></h2>
             <div class="timeline">
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media"><img src="./assets/fotos/foto-atm-sayula.jpg" alt="Cajero Banorte — servicio en campo en Sayula, Veracruz" loading="lazy"><span class="media-chip"><img src="./assets/logos/logo-banorte.svg" alt="Banorte"></span></div>
+                    <p class="media-caption">Cajero Banorte, Sayula, Veracruz — servicio en campo</p>
                     <h3>Ingeniero de Telecomunicaciones <span>| ADS — Advanced Data Services</span></h3>
                     <span class="date">Noviembre 2026 – Actualidad</span>
                     <ul>
@@ -118,6 +525,7 @@
                     </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media logo-tile"><img src="./assets/logos/logo-srv.svg" alt="SrvIT"></div>
                     <h3>Ingeniero de Desarrollo <span>| SrvIT — Managed Secure IT Services</span></h3>
                     <span class="date">Enero 2026 – Actualidad</span>
                     <ul>
@@ -127,6 +535,7 @@
                     </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media logo-tile"><div class="mono">JC</div><span class="tile-sub">Consultoría de TI</span></div>
                     <h3>Fundador y Consultor de TI <span>| JC Consultoría de TI</span></h3>
                     <span class="date">Actualidad</span>
                     <ul>
@@ -135,6 +544,8 @@
                     </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media"><img src="./assets/fotos/foto-torre-escalador.jpg" alt="Escalando una torre de telecomunicaciones en el C5 Jalisco" loading="lazy"><span class="media-chip"><img src="./assets/logos/logo-seguritech.png" alt="Seguritech"></span></div>
+                    <p class="media-caption">Torres del C5 Jalisco — escalada y mantenimiento</p>
                     <h3>Ingeniero de Redes <span>| Seguritech Sistemas S.A. de C.V.</span></h3>
                     <span class="date">Agosto 2025 – Noviembre 2025</span>
                     <ul>
@@ -144,6 +555,7 @@
                     </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media logo-tile"><img src="./assets/logos/logo-pizzahut.svg" alt="Pizza Hut"></div>
                     <h3>Supervisor de Soporte Técnico, Zona Occidente <span>| Food Delivery Brands (Pizza Hut)</span></h3>
                     <span class="date">Marzo 2024 – Junio 2025</span>
                     <ul>
@@ -153,6 +565,8 @@
                     </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media"><img src="./assets/fotos/foto-rack-acayucan.jpg" alt="Rack de centro de datos con firewall y cableado estructurado" loading="lazy"><span class="media-chip"><img src="./assets/logos/logo-soluciones-tec.svg" alt="Soluciones Tecnológicas"></span></div>
+                    <p class="media-caption">Rack de centro de datos — firewall y cableado estructurado</p>
                     <h3>Administrador de Infraestructuras de TI <span>| Soluciones Tecnológicas S.A. de C.V., Zapopan, Jalisco</span></h3>
                     <span class="date">Mayo 2023 – Febrero 2024</span>
                     <ul>
@@ -162,6 +576,7 @@
                     </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media logo-tile"><img src="./assets/logos/icon-persona.svg" alt="Consultor TI independiente" class="icon-tile-img"></div>
                     <h3>Consultor TI <span>| Independiente</span></h3>
                     <span class="date">Mayo 2022 – Marzo 2023</span>
                     <ul>
@@ -170,6 +585,8 @@
                     </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media"><img src="./assets/fotos/foto-firewall-acayucan.jpg" alt="Firewall Fortinet con cableado de red" loading="lazy"><span class="media-chip"><img src="./assets/logos/logo-sertec.svg" alt="SERTEC"></span></div>
+                    <p class="media-caption">Firewall Fortinet y cableado estructurado</p>
                     <h3>Analista de TI <span>| SERTEC, Guadalajara, Jalisco</span></h3>
                     <span class="date">Diciembre 2020 – Febrero 2022</span>
                     <ul>
@@ -178,6 +595,7 @@
                     </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media logo-tile"><img src="./assets/logos/logo-compucad.svg" alt="CompuCad"></div>
                     <h3>Consultor Técnico en Monitoreo y Gestión Remota <span>| CompuCad, Guadalajara, Jalisco</span></h3>
                     <span class="date">Junio 2019 – Octubre 2020</span>
                     <ul>
@@ -186,6 +604,8 @@
                     </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media"><img src="./assets/fotos/foto-torres-antenas.jpg" alt="Antenas de telecomunicaciones en Minatitlán, Veracruz" loading="lazy"></div>
+                    <p class="media-caption">Antenas de telecomunicaciones llevando internet a las comunidades de Minatitlán</p>
                     <h3>Asesor Operativo <span>| Telecomunicaciones Web Galeana, Minatitlán, Veracruz</span></h3>
                     <span class="date">Abril 2017 – Marzo 2018</span>
                     <ul>
@@ -194,6 +614,7 @@
                     </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media logo-tile"><img src="./assets/logos/logo-tecnm.png" alt="Tecnológico Nacional de México"></div>
                     <h3>Responsable del Centro de Cómputo <span>| Instituto Tecnológico de Minatitlán, Minatitlán, Veracruz</span></h3>
                     <span class="date">Febrero 2017 – Diciembre 2018</span>
                     <ul>
@@ -208,15 +629,223 @@
     <section id="formacion" class="formacion section-padding">
         <div class="container">
             <h2 class="section-title">Formación <span>Académica</span></h2>
+            <h3 class="carousel-subhead">Logros académicos</h3>
+            <p class="section-subtitle" style="text-align: center; color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.05rem; max-width: 800px; margin-left: auto; margin-right: auto;">Toca cualquier tarjeta para ver el certificado a tamaño completo, sin visor externo; usa la lupa para ampliar la foto.</p>
+            <div class="carousel carousel-logros">
+                <div class="carousel-viewport">
+                    <div class="carousel-track">
+                    <article class="carousel-slide" data-href="./assets/certificados/cert-az900.jpg" data-link-label="Ver el certificado completo" data-full="./assets/certificados/cert-az900.jpg">
+                        <div class="carousel-media logo-strip"><img class="carousel-badge" src="./assets/logos/badge-az900.png" alt="Microsoft AZ-900 — Azure Fundamentals" loading="lazy"></div>
+                        <h3>Microsoft AZ-900 — Fundamentos de Azure</h3>
+                        <p>Certificación Microsoft: Fundamentos de Azure.</p>
+                        <a class="carousel-cta" href="./assets/certificados/cert-az900.jpg" target="_blank" rel="noopener">Ver el certificado completo &rarr;</a>
+                        <a class="carousel-verify" href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" rel="noopener">Verificar en Credly &nearr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="./assets/logos/badge-ai900.png" data-link-label="Ver la insignia" data-full="./assets/logos/badge-ai900.png">
+                        <div class="carousel-media logo-strip"><img class="carousel-badge" src="./assets/logos/badge-ai900.png" alt="Microsoft AI-900 — Azure AI Fundamentals" loading="lazy"></div>
+                        <h3>Microsoft AI-900 — Fundamentos de IA en Azure</h3>
+                        <p>Certificación Microsoft: Fundamentos de IA en Azure — puntaje 929/700, mayo de 2026.</p>
+                        <a class="carousel-cta" href="./assets/logos/badge-ai900.png" target="_blank" rel="noopener">Ver la insignia &rarr;</a>
+                        <a class="carousel-verify" href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" rel="noopener">Verificar en Credly &nearr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="./assets/logos/badge-dp900.png" data-link-label="Ver la insignia" data-full="./assets/logos/badge-dp900.png">
+                        <div class="carousel-media logo-strip"><img class="carousel-badge" src="./assets/logos/badge-dp900.png" alt="Microsoft DP-900 — Azure Data Fundamentals" loading="lazy"></div>
+                        <h3>Microsoft DP-900 — Fundamentos de Datos en Azure</h3>
+                        <p>Certificación Microsoft: Fundamentos de Datos en Azure.</p>
+                        <a class="carousel-cta" href="./assets/logos/badge-dp900.png" target="_blank" rel="noopener">Ver la insignia &rarr;</a>
+                        <a class="carousel-verify" href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" rel="noopener">Verificar en Credly &nearr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="./assets/certificados/cert-ms900.jpg" data-link-label="Ver el certificado completo" data-full="./assets/certificados/cert-ms900.jpg">
+                        <div class="carousel-media logo-strip"><img class="carousel-badge" src="./assets/logos/badge-ms900.png" alt="Microsoft MS-900 — Microsoft 365 Fundamentals" loading="lazy"></div>
+                        <h3>Microsoft MS-900 — Fundamentos de Microsoft 365</h3>
+                        <p>Certificación Microsoft: Fundamentos de Microsoft 365.</p>
+                        <a class="carousel-cta" href="./assets/certificados/cert-ms900.jpg" target="_blank" rel="noopener">Ver el certificado completo &rarr;</a>
+                        <a class="carousel-verify" href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" rel="noopener">Verificar en Credly &nearr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="./assets/certificados/cert-sc900.jpg" data-link-label="Ver el certificado completo" data-full="./assets/certificados/cert-sc900.jpg">
+                        <div class="carousel-media logo-strip"><img class="carousel-badge" src="./assets/logos/badge-sc900.png" alt="Microsoft SC-900 — Security, Compliance and Identity" loading="lazy"></div>
+                        <h3>Microsoft SC-900 — Seguridad, Cumplimiento e Identidad</h3>
+                        <p>Certificación Microsoft: Fundamentos de Seguridad, Cumplimiento e Identidad.</p>
+                        <a class="carousel-cta" href="./assets/certificados/cert-sc900.jpg" target="_blank" rel="noopener">Ver el certificado completo &rarr;</a>
+                        <a class="carousel-verify" href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" rel="noopener">Verificar en Credly &nearr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="./assets/fotos/foto-certificado-azure-2019.jpg" data-link-label="Ver la foto" data-full="./assets/fotos/foto-certificado-azure-2019.jpg">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-certificado-azure-2019.jpg" alt="Microsoft Azure certificate — Guadalajara" loading="lazy"></div>
+                        <h3>Certificado Microsoft Azure — Guadalajara</h3>
+                        <p>Certificado de logro en Microsoft Azure, Guadalajara, junio de 2019.</p>
+                        <a class="carousel-cta" href="./assets/fotos/foto-certificado-azure-2019.jpg" target="_blank" rel="noopener">Ver la foto &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="./assets/fotos/foto-reconocimiento-tecnm-2019.jpg" data-link-label="Ver la foto" data-full="./assets/fotos/foto-reconocimiento-tecnm-2019.jpg">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-reconocimiento-tecnm-2019.jpg" alt="Hackathon recognition — TecNM Minatitlán" loading="lazy"></div>
+                        <h3>Reconocimiento del hackathon — TecNM Minatitlán</h3>
+                        <p>Reconocimiento por mi desempeño en el Cloud University Hackathon 2019.</p>
+                        <a class="carousel-cta" href="./assets/fotos/foto-reconocimiento-tecnm-2019.jpg" target="_blank" rel="noopener">Ver la foto &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="./assets/fotos/foto-hackathon-tecnm-2019.jpg" data-link-label="Ver la foto" data-full="./assets/fotos/foto-hackathon-tecnm-2019.jpg">
+                        <div class="carousel-media"><img src="./assets/fotos/foto-hackathon-tecnm-2019.jpg" alt="Hackathon — TecNM Minatitlán" loading="lazy"></div>
+                        <h3>Hackathon — TecNM Minatitlán</h3>
+                        <p>Mi equipo en el Cloud University Hackathon 2019, TecNM Minatitlán, marzo de 2019.</p>
+                        <a class="carousel-cta" href="./assets/fotos/foto-hackathon-tecnm-2019.jpg" target="_blank" rel="noopener">Ver la foto &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="./assets/certificados/constancia-metodo566.jpg" data-link-label="Ver el diplomado completo" data-full="./assets/certificados/constancia-metodo566.jpg">
+                        <div class="carousel-media logo-strip"><span class="logo-chip logo-chip-dark"><img src="./assets/logos/logo-icemexico.png" alt="Diploma in Consulting and Certification — ICEMéxico" loading="lazy"></span></div>
+                        <h3>Diplomado en Consultoría y Certificación — ICEMéxico</h3>
+                        <p>Estándares de consultoría y certificación EC0217.01 y EC0366, 2025–2026.</p>
+                        <a class="carousel-cta" href="./assets/certificados/constancia-metodo566.jpg" target="_blank" rel="noopener">Ver el diplomado completo &rarr;</a>
+                        <a class="carousel-verify" href="https://www.icemexico.com" target="_blank" rel="noopener">Visitar ICEMéxico &nearr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="https://diplomado.condusef.gob.mx/" data-link-label="Ver la institución">
+                        <div class="carousel-media logo-strip"><span class="mono-text">CONDUSEF</span></div>
+                        <h3>Diplomado CONDUSEF</h3>
+                        <p>Diplomado de educación financiera emitido por la CONDUSEF, 2025.</p>
+                        <a class="carousel-cta" href="https://diplomado.condusef.gob.mx/" target="_blank" rel="noopener">Ver la institución &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="https://minatitlan.tecnm.mx/" data-link-label="Ver la institución">
+                        <div class="carousel-media logo-strip"><span class="mono-text">B1</span></div>
+                        <h3>Inglés B1 — certificado oficial</h3>
+                        <p>Inglés intermedio (B1) con certificado oficial.</p>
+                        <a class="carousel-cta" href="https://minatitlan.tecnm.mx/" target="_blank" rel="noopener">Ver la institución &rarr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="./assets/certificados/cert-bigschool-ia2026.jpg" data-link-label="Ver el certificado completo" data-full="./assets/certificados/cert-bigschool-ia2026.jpg">
+                        <div class="carousel-media logo-strip"><span class="mono-text">BigSchool</span></div>
+                        <h3>Curso de IA 2026 — BIG school</h3>
+                        <p>Certificado de asistencia al Curso de IA 2026 — Vibe Coding y Automatizaciones, 6 horas, 16 ene 2026.</p>
+                        <a class="carousel-cta" href="./assets/certificados/cert-bigschool-ia2026.jpg" target="_blank" rel="noopener">Ver el certificado completo &rarr;</a>
+                        <a class="carousel-verify" href="https://thebigschool.com/" target="_blank" rel="noopener">Visitar BIG school &nearr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="./assets/certificados/cert-linkedin-fullstack.jpg" data-link-label="Ver el certificado completo" data-full="./assets/certificados/cert-linkedin-fullstack.jpg">
+                        <div class="carousel-media logo-strip"><span class="mono-text">LinkedIn</span></div>
+                        <h3>Full Stack / Frontend — LinkedIn Learning</h3>
+                        <p>Certificado de finalización: Fundamentos del desarrollo web Full Stack o Frontend.</p>
+                        <a class="carousel-cta" href="./assets/certificados/cert-linkedin-fullstack.jpg" target="_blank" rel="noopener">Ver el certificado completo &rarr;</a>
+                        <a class="carousel-verify" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver en LinkedIn &nearr;</a>
+                    </article>
+                    <article class="carousel-slide" data-href="./assets/certificados/cert-guia-youtube.jpg" data-link-label="Ver el certificado completo" data-full="./assets/certificados/cert-guia-youtube.jpg">
+                        <div class="carousel-media logo-strip"><span class="mono-text">YouTube</span></div>
+                        <h3>Guía de Inicio YouTube</h3>
+                        <p>Certificado de finalización: Guía de inicio rápido de YouTube, Academia de Creadores.</p>
+                        <a class="carousel-cta" href="./assets/certificados/cert-guia-youtube.jpg" target="_blank" rel="noopener">Ver el certificado completo &rarr;</a>
+                        <a class="carousel-verify" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Canal de YouTube &nearr;</a>
+                    </article>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous slide">&#8249;</button>
+                    <span class="carousel-count">1 / 14</span>
+                    <button class="carousel-arrow carousel-next" type="button" aria-label="Next slide">&#8250;</button>
+                </div>
+            </div>
+            <h3 class="carousel-subhead">Trayectoria académica</h3>
+            <p class="section-subtitle" style="text-align: center; color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.05rem; max-width: 800px; margin-left: auto; margin-right: auto;">Todos los certificados y logros académicos, como imagen — toca cualquier tarjeta para verla a tamaño completo.</p>
+            <div class="gallery-grid">
+                <article class="gallery-card gallery-card-text" data-href="https://minatitlan.tecnm.mx/" data-link-label="Ver la institución">
+                    <div class="gallery-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-tecnm.png" alt="Tecnológico Nacional de México" loading="lazy"></span></div>
+                    <h3>Ingeniería en Sistemas Computacionales</h3>
+                    <p class="gallery-meta">Tecnológico Nacional de México, Minatitlán · 2015–2019</p>
+                    <p class="gallery-desc">Ingeniería en Sistemas Computacionales, 260/260 créditos (100%).</p>
+                </article>
+                <article class="gallery-card gallery-card-text" data-href="https://minatitlan.tecnm.mx/" data-link-label="Ver la institución">
+                    <div class="gallery-media logo-strip"><span class="mono-text">B1</span></div>
+                    <h3>Inglés B1 — certificado oficial</h3>
+                    <p class="gallery-meta">TecNM Minatitlán · 2016–2018</p>
+                    <p class="gallery-desc">Inglés intermedio (B1) con certificado oficial.</p>
+                </article>
+                <article class="gallery-card" data-href="./assets/fotos/foto-hackathon-tecnm-2019.jpg" data-link-label="Ver la foto completa" data-full="./assets/fotos/foto-hackathon-tecnm-2019.jpg">
+                    <div class="gallery-media"><img src="./assets/fotos/foto-hackathon-tecnm-2019.jpg" alt="Hackathon — TecNM Minatitlán" loading="lazy"></div>
+                    <h3>Hackathon — TecNM Minatitlán</h3>
+                    <p class="gallery-meta">TecNM Minatitlán · marzo de 2019</p>
+                    <p class="gallery-desc">Mi equipo en el Cloud University Hackathon 2019.</p>
+                </article>
+                <article class="gallery-card" data-href="./assets/fotos/foto-reconocimiento-tecnm-2019.jpg" data-link-label="Ver la foto completa" data-full="./assets/fotos/foto-reconocimiento-tecnm-2019.jpg">
+                    <div class="gallery-media"><img src="./assets/fotos/foto-reconocimiento-tecnm-2019.jpg" alt="Hackathon recognition — TecNM Minatitlán" loading="lazy"></div>
+                    <h3>Reconocimiento del hackathon — TecNM Minatitlán</h3>
+                    <p class="gallery-meta">TecNM Minatitlán · marzo de 2019</p>
+                    <p class="gallery-desc">Reconocimiento por mi desempeño en el Cloud University Hackathon 2019.</p>
+                </article>
+                <article class="gallery-card" data-href="./assets/fotos/foto-certificado-azure-2019.jpg" data-link-label="Ver la foto completa" data-full="./assets/fotos/foto-certificado-azure-2019.jpg">
+                    <div class="gallery-media"><img src="./assets/fotos/foto-certificado-azure-2019.jpg" alt="Microsoft Azure certificate — Guadalajara" loading="lazy"></div>
+                    <h3>Certificado Microsoft Azure — Guadalajara</h3>
+                    <p class="gallery-meta">Microsoft · junio de 2019</p>
+                    <p class="gallery-desc">Certificado de logro en Microsoft Azure, Guadalajara.</p>
+                </article>
+                <article class="gallery-card" data-href="./assets/certificados/cert-linkedin-fullstack.jpg" data-link-label="Ver el certificado completo" data-full="./assets/certificados/cert-linkedin-fullstack.jpg">
+                    <div class="gallery-media"><img src="./assets/certificados/cert-linkedin-fullstack.jpg" alt="LinkedIn Learning certificate — Full Stack or Frontend" loading="lazy"></div>
+                    <h3>Full Stack / Frontend — LinkedIn Learning</h3>
+                    <p class="gallery-meta">LinkedIn Learning · 18 jun 2021</p>
+                    <p class="gallery-desc">Certificado de finalización: Fundamentos del desarrollo web Full Stack o Frontend.</p>
+                    <a class="gallery-verify" href="https://www.linkedin.com/in/jesusemmanueljimenezcarlos-isc" target="_blank" rel="noopener">Ver en LinkedIn &nearr;</a>
+                </article>
+                <article class="gallery-card" data-href="./assets/certificados/cert-guia-youtube.jpg" data-link-label="Ver el certificado completo" data-full="./assets/certificados/cert-guia-youtube.jpg">
+                    <div class="gallery-media"><img src="./assets/certificados/cert-guia-youtube.jpg" alt="YouTube Quickstart Guide certificate" loading="lazy"></div>
+                    <h3>Guía de Inicio YouTube</h3>
+                    <p class="gallery-meta">Academia de Creadores de YouTube · 19 sep 2021</p>
+                    <p class="gallery-desc">Certificado de finalización: Guía de inicio rápido de YouTube.</p>
+                    <a class="gallery-verify" href="https://www.youtube.com/@JesusEmmanuelJC" target="_blank" rel="noopener">Canal de YouTube &nearr;</a>
+                </article>
+                <article class="gallery-card" data-href="./assets/certificados/cert-az900.jpg" data-link-label="Ver el certificado completo" data-full="./assets/certificados/cert-az900.jpg">
+                    <div class="gallery-media"><img src="./assets/certificados/cert-az900.jpg" alt="Microsoft AZ-900 certificate" loading="lazy"></div>
+                    <h3>Microsoft AZ-900 — Fundamentos de Azure</h3>
+                    <p class="gallery-meta">Microsoft · 27 may 2025</p>
+                    <p class="gallery-desc">Certificación Microsoft: Fundamentos de Azure.</p>
+                    <a class="gallery-verify" href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" rel="noopener">Verificar en Credly &nearr;</a>
+                </article>
+                <article class="gallery-card gallery-card-text" data-href="https://diplomado.condusef.gob.mx/" data-link-label="Ver la institución">
+                    <div class="gallery-media logo-strip"><span class="mono-text">CONDUSEF</span></div>
+                    <h3>Diplomado CONDUSEF</h3>
+                    <p class="gallery-meta">CONDUSEF · 2025</p>
+                    <p class="gallery-desc">Diplomado de educación financiera emitido por la CONDUSEF.</p>
+                </article>
+                <article class="gallery-card" data-href="./assets/certificados/cert-sc900.jpg" data-link-label="Ver el certificado completo" data-full="./assets/certificados/cert-sc900.jpg">
+                    <div class="gallery-media"><img src="./assets/certificados/cert-sc900.jpg" alt="Microsoft SC-900 certificate" loading="lazy"></div>
+                    <h3>Microsoft SC-900 — Seguridad, Cumplimiento e Identidad</h3>
+                    <p class="gallery-meta">Microsoft · 11 nov 2025</p>
+                    <p class="gallery-desc">Certificación Microsoft: Fundamentos de Seguridad, Cumplimiento e Identidad.</p>
+                    <a class="gallery-verify" href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" rel="noopener">Verificar en Credly &nearr;</a>
+                </article>
+                <article class="gallery-card" data-href="./assets/certificados/constancia-metodo566.jpg" data-link-label="Ver el diplomado completo" data-full="./assets/certificados/constancia-metodo566.jpg">
+                    <div class="gallery-media"><img src="./assets/certificados/constancia-metodo566.jpg" alt="ICEMéxico Método 566 constancia" loading="lazy"></div>
+                    <h3>Diplomado en Consultoría y Certificación — ICEMéxico</h3>
+                    <p class="gallery-meta">Universidad ICEMéxico · 2025–2026</p>
+                    <p class="gallery-desc">Constancia: 35 horas, “Método 566 — Prestación de Servicios de Consultoría en Negocios”. Diplomado (EC0217.01, EC0366), en curso.</p>
+                    <a class="gallery-verify" href="https://www.icemexico.com" target="_blank" rel="noopener">Visitar ICEMéxico &nearr;</a>
+                </article>
+                <article class="gallery-card" data-href="./assets/certificados/cert-bigschool-ia2026.jpg" data-link-label="Ver el certificado completo" data-full="./assets/certificados/cert-bigschool-ia2026.jpg">
+                    <div class="gallery-media"><img src="./assets/certificados/cert-bigschool-ia2026.jpg" alt="BIG school AI 2026 course certificate" loading="lazy"></div>
+                    <h3>Curso de IA 2026 — BIG school</h3>
+                    <p class="gallery-meta">BIG school · 16 ene 2026</p>
+                    <p class="gallery-desc">Certificado de asistencia al Curso de IA 2026 — Vibe Coding y Automatizaciones, 6 horas.</p>
+                    <a class="gallery-verify" href="https://thebigschool.com/" target="_blank" rel="noopener">Visitar BIG school &nearr;</a>
+                </article>
+                <article class="gallery-card" data-href="./assets/certificados/cert-ms900.jpg" data-link-label="Ver el certificado completo" data-full="./assets/certificados/cert-ms900.jpg">
+                    <div class="gallery-media"><img src="./assets/certificados/cert-ms900.jpg" alt="Microsoft MS-900 certificate" loading="lazy"></div>
+                    <h3>Microsoft MS-900 — Fundamentos de Microsoft 365</h3>
+                    <p class="gallery-meta">Microsoft · 19 mar 2026</p>
+                    <p class="gallery-desc">Certificación Microsoft: Fundamentos de Microsoft 365.</p>
+                    <a class="gallery-verify" href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" rel="noopener">Verificar en Credly &nearr;</a>
+                </article>
+                <article class="gallery-card" data-href="./assets/logos/badge-ai900.png" data-link-label="Ver la insignia completa" data-full="./assets/logos/badge-ai900.png">
+                    <div class="gallery-media logo-strip"><img class="carousel-badge" src="./assets/logos/badge-ai900.png" alt="Microsoft AI-900 — Azure AI Fundamentals badge" loading="lazy"></div>
+                    <h3>Microsoft AI-900 — Fundamentos de IA en Azure</h3>
+                    <p class="gallery-meta">Microsoft · 19 may 2026</p>
+                    <p class="gallery-desc">Certificación Microsoft: Fundamentos de IA en Azure — puntaje 929/700.</p>
+                    <a class="gallery-verify" href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" rel="noopener">Verificar en Credly &nearr;</a>
+                </article>
+                <article class="gallery-card" data-href="./assets/logos/badge-dp900.png" data-link-label="Ver la insignia completa" data-full="./assets/logos/badge-dp900.png">
+                    <div class="gallery-media logo-strip"><img class="carousel-badge" src="./assets/logos/badge-dp900.png" alt="Microsoft DP-900 — Azure Data Fundamentals badge" loading="lazy"></div>
+                    <h3>Microsoft DP-900 — Fundamentos de Datos en Azure</h3>
+                    <p class="gallery-meta">Microsoft · 29 may 2026</p>
+                    <p class="gallery-desc">Certificación Microsoft: Fundamentos de Datos en Azure.</p>
+                    <a class="gallery-verify" href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" rel="noopener">Verificar en Credly &nearr;</a>
+                </article>
+            </div>
             <div class="timeline">
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media logo-tile"><img src="./assets/logos/logo-tecnm.png" alt="Tecnológico Nacional de México"></div>
                     <h3>Ingeniería en Sistemas Computacionales <span>| Tecnológico Nacional de México, Campus Minatitlán</span></h3>
                     <span class="date">2015 – 2019</span>
-                    <ul>
-                        <li>Titulación en proceso.</li>
-                    </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media logo-tile logo-tile-dark"><img src="./assets/logos/logo-icemexico.png" alt="ICEMéxico"></div>
                     <h3>Diplomado en Consultoría y Certificación <span>| ICEMéxico (EC0217.01 y EC0366)</span></h3>
                     <span class="date">2025 – 2026, en curso</span>
                     <ul>
@@ -224,6 +853,7 @@
                     </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media logo-tile"><div class="mono-text">CONDUSEF</div><span class="tile-sub">Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros</span></div>
                     <h3>Diplomado CONDUSEF</h3>
                     <span class="date">2025</span>
                     <ul>
@@ -231,6 +861,7 @@
                     </ul>
                 </div>
                 <div class="timeline-item glass-panel">
+                    <div class="timeline-media logo-tile"><div class="mono">B1</div><span class="tile-sub">Inglés · Intermedio</span></div>
                     <h3>Inglés B1 <span>| Constancia oficial</span></h3>
                     <span class="date">Certificado</span>
                     <ul>
@@ -248,36 +879,42 @@
             <div class="skills-grid">
                 <div class="skill-group glass-panel">
                     <h3><i class='bx bx-cloud'></i> Nube y Microsoft 365</h3>
+                    <div class="skill-logos"><span class="logo-chip"><img src="./assets/logos/logo-azure.svg" alt="Microsoft Azure"></span><span class="logo-chip"><img src="./assets/logos/logo-microsoft365.svg" alt="Microsoft 365"></span><span class="logo-chip"><img src="./assets/logos/logo-aws.svg" alt="AWS"></span><span class="logo-chip"><img src="./assets/logos/logo-microsoft.svg" alt="Microsoft"></span></div>
                     <div class="skill-tags">
                         <span>Microsoft Azure</span><span>Microsoft 365 (administración)</span><span>Azure Virtual Desktop</span><span>SharePoint</span><span>OneDrive</span><span>AWS</span>
                     </div>
                 </div>
                 <div class="skill-group glass-panel">
                     <h3><i class='bx bx-id-card'></i> Identidad e Infraestructura</h3>
+                    <div class="skill-logos"><span class="logo-chip"><img src="./assets/logos/logo-microsoft.svg" alt="Microsoft"></span><span class="logo-chip"><img src="./assets/logos/logo-vmware.svg" alt="VMware"></span></div>
                     <div class="skill-tags">
                         <span>Entra ID</span><span>Active Directory</span><span>Windows Server</span><span>VMware vSphere / vCenter</span>
                     </div>
                 </div>
                 <div class="skill-group glass-panel">
                     <h3><i class='bx bx-line-chart'></i> Monitoreo y Respaldo</h3>
+                    <div class="skill-logos"><span class="logo-chip"><img src="./assets/logos/logo-prtg.svg" alt="PRTG"></span><span class="logo-chip"><img src="./assets/logos/logo-zabbix.svg" alt="Zabbix"></span><span class="logo-chip"><img src="./assets/logos/logo-veeam.svg" alt="Veeam"></span><span class="logo-chip"><img src="./assets/logos/logo-azure.svg" alt="Azure Monitor"></span></div>
                     <div class="skill-tags">
                         <span>PRTG</span><span>Zabbix</span><span>Azure Monitor</span><span>Veeam Backup</span><span>Recuperación ante desastres (DRP)</span>
                     </div>
                 </div>
                 <div class="skill-group glass-panel">
                     <h3><i class='bx bx-network-chart'></i> Redes</h3>
+                    <div class="skill-logos"><span class="logo-chip"><img src="./assets/logos/logo-cisco.svg" alt="Cisco"></span><span class="logo-chip"><img src="./assets/logos/logo-fortinet.svg" alt="Fortinet"></span><span class="logo-chip"><img src="./assets/logos/logo-aruba.svg" alt="Aruba"></span><span class="logo-chip"><img src="./assets/logos/logo-tellabs.svg" alt="Tellabs"></span></div>
                     <div class="skill-tags">
                         <span>Switching</span><span>Routing</span><span>Fibra óptica</span><span>VLANs</span><span>DHCP</span><span>DNS</span><span>Fortinet</span><span>Cisco</span>
                     </div>
                 </div>
                 <div class="skill-group glass-panel">
                     <h3><i class='bx bx-code-alt'></i> Desarrollo</h3>
+                    <div class="skill-logos"><span class="logo-chip"><img src="./assets/logos/logo-python.svg" alt="Python"></span><span class="logo-chip"><img src="./assets/logos/logo-java.svg" alt="Java"></span><span class="logo-chip"><img src="./assets/logos/logo-javascript.png" alt="JavaScript"></span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="GitHub"></span></div>
                     <div class="skill-tags">
                         <span>Java</span><span>JavaScript</span><span>Python</span><span>HTML</span><span>CSS</span><span>PHP</span><span>C</span><span>C++</span><span>SQL / MySQL</span>
                     </div>
                 </div>
                 <div class="skill-group glass-panel">
                     <h3><i class='bx bx-briefcase'></i> ERP, Herramientas y Métodos</h3>
+                    <div class="skill-logos"><span class="logo-chip"><img src="./assets/logos/logo-odoo.svg" alt="Odoo"></span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="GitHub"></span></div>
                     <div class="skill-tags">
                         <span>Odoo v12 / v16</span><span>Contpaq</span><span>MS Project</span><span>Visio</span><span>GitHub</span><span>SCRUM</span><span>Ágil</span><span>UML</span>
                     </div>
@@ -294,7 +931,7 @@
             <div class="projects-grid">
                 <a href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/azure-ops-toolkit" target="_blank" style="text-decoration: none;">
                     <div class="project-card glass-panel">
-                        <i class='bx bx-cloud'></i>
+                        <div class="project-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-azure.svg" alt="Microsoft Azure"></span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="GitHub"></span></div>
                         <h3>Azure Ops Toolkit</h3>
                         <p>Toolkit de operación de Azure: automatización para Entra ID, máquinas virtuales, Azure Virtual Desktop, monitoreo, respaldos y gestión de parches — scripts en Azure CLI y PowerShell.</p>
                         <span class="btn-small" style="margin-top:auto; align-self:flex-start; padding: 0.5rem 1rem; border:1px solid var(--accent); border-radius:1.5rem; color: var(--accent);">Ver en GitHub</span>
@@ -302,7 +939,7 @@
                 </a>
                 <a href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/generador-plantillas-tuberias" target="_blank" style="text-decoration: none;">
                     <div class="project-card glass-panel">
-                        <i class='bx bx-ruler'></i>
+                        <div class="project-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-javascript.png" alt="JavaScript"></span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="GitHub"></span></div>
                         <h3>Generador de Plantillas de Tuberías</h3>
                         <p>Herramienta web que genera la plantilla (boca de pez) para unir dos tubos del mismo o diferente diámetro en cualquier ángulo: vista previa, simulación 3D e impresión 1:1 en carta.</p>
                         <span class="btn-small" style="margin-top:auto; align-self:flex-start; padding: 0.5rem 1rem; border:1px solid var(--accent); border-radius:1.5rem; color: var(--accent);">Ver en GitHub</span>
@@ -310,7 +947,7 @@
                 </a>
                 <a href="https://github.com/Jesus-Emmanuel-Jimenez-Carlos/jc-consultoria-landing" target="_blank" style="text-decoration: none;">
                     <div class="project-card glass-panel">
-                        <i class='bx bx-building-house'></i>
+                        <div class="project-media logo-strip"><span class="mono">JC</span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="GitHub"></span></div>
                         <h3>JC Consultoría de TI</h3>
                         <p>Landing institucional y calculadora interactiva para mi consultora de TI: redes, centros de datos, administración de servidores y cómputo en la nube (FinOps).</p>
                         <span class="btn-small" style="margin-top:auto; align-self:flex-start; padding: 0.5rem 1rem; border:1px solid var(--accent); border-radius:1.5rem; color: var(--accent);">Ver en GitHub</span>
@@ -318,7 +955,7 @@
                 </a>
                 <a href="https://sites.google.com/view/jejcengineeringcomputer/inicio" target="_blank" style="text-decoration: none;">
                     <div class="project-card glass-panel">
-                        <i class='bx bx-cloud'></i>
+                        <div class="project-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-tecnm.png" alt="Tecnológico Nacional de México"></span><span class="logo-chip"><img src="./assets/logos/logo-azure.svg" alt="Microsoft Azure"></span></div>
                         <h3>Hackathon Azure Compucloud</h3>
                         <p>Participación en el Hackathon Azure Compucloud en el Tecnológico Nacional de México campus Minatitlán. Haz clic para ver información detallada.</p>
                         <span class="btn-small" style="margin-top:auto; align-self:flex-start; padding: 0.5rem 1rem; border:1px solid var(--accent); border-radius:1.5rem; color: var(--accent);">Ver Detalles</span>
@@ -326,7 +963,7 @@
                 </a>
                 <a href="https://sites.google.com/view/jejcengineeringcomputer/network" target="_blank" style="text-decoration: none;">
                     <div class="project-card glass-panel">
-                        <i class='bx bx-tv'></i>
+                        <div class="project-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-sertec.svg" alt="SERTEC"></span><span class="logo-chip"><img src="./assets/logos/logo-cisco.svg" alt="Cisco"></span></div>
                         <h3>Conexión de Pantallas (Sertec)</h3>
                         <p>Propuesta y diagrama para la red de conexión de pantallas en los 2 pisos del edificio del Call Center de American Express. Haz clic para ver el diagrama.</p>
                         <span class="btn-small" style="margin-top:auto; align-self:flex-start; padding: 0.5rem 1rem; border:1px solid var(--accent); border-radius:1.5rem; color: var(--accent);">Ver Detalles</span>
@@ -334,7 +971,7 @@
                 </a>
                 <a href="https://sites.google.com/view/jejcengineeringcomputer/información" target="_blank" style="text-decoration: none;">
                     <div class="project-card glass-panel">
-                        <i class='bx bx-line-chart'></i>
+                        <div class="project-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-python.svg" alt="Python"></span><span class="logo-chip"><img src="./assets/logos/logo-github.svg" alt="GitHub"></span></div>
                         <h3>Trazo de Graficación</h3>
                         <p>Desarrollo de trazos y graficación mediante técnicas de programación. Haz clic para revisar los anexos visuales.</p>
                         <span class="btn-small" style="margin-top:auto; align-self:flex-start; padding: 0.5rem 1rem; border:1px solid var(--accent); border-radius:1.5rem; color: var(--accent);">Ver Detalles</span>
@@ -342,7 +979,7 @@
                 </a>
                 <a href="https://sites.google.com/view/jejcengineeringcomputer/información" target="_blank" style="text-decoration: none;">
                     <div class="project-card glass-panel">
-                        <i class='bx bx-building-house'></i>
+                        <div class="project-media logo-strip"><span class="logo-chip"><img src="./assets/logos/logo-sertec.svg" alt="SERTEC"></span></div>
                         <h3>Mejoras en Sertec</h3>
                         <p>Propuestas de mejora de aspectos críticos detectados en la empresa, incluyendo descripción del problema y solución planteada.</p>
                         <span class="btn-small" style="margin-top:auto; align-self:flex-start; padding: 0.5rem 1rem; border:1px solid var(--accent); border-radius:1.5rem; color: var(--accent);">Ver Detalles</span>
@@ -350,7 +987,7 @@
                 </a>
                 <a href="https://sites.google.com/view/jejcengineeringcomputer/inicio" target="_blank" style="text-decoration: none;">
                     <div class="project-card glass-panel">
-                        <i class='bx bx-server'></i>
+                        <div class="project-media"><img src="./assets/fotos/foto-gabinete-equipo.jpg" alt="Equipo de TI: UPS y unidad terminal de red" loading="lazy"></div>
                         <h3>Soluciones Tecnológicas (TI)</h3>
                         <p>Mantenimiento de infraestructura TI para el ensamble, programación y envío de maquinaria a la industria automotriz y aeronáutica.</p>
                         <span class="btn-small" style="margin-top:auto; align-self:flex-start; padding: 0.5rem 1rem; border:1px solid var(--accent); border-radius:1.5rem; color: var(--accent);">Ver Detalles</span>
@@ -376,6 +1013,7 @@
             <div class="projects-grid">
                 <!-- Blog Card 1 -->
                 <div class="project-card glass-panel flex-card">
+                    <div class="project-media"><img src="./assets/fotos/foto-rack-blog.jpg" alt="Rack de centro de datos con pantalla de monitoreo" loading="lazy"></div>
                     <span class="date" style="color:var(--accent); font-size:0.9rem; font-weight:600;"><i class='bx bx-calendar'></i> Reciente</span>
                     <h3>Migración a Cloud y automatización extrema con scripts en Bash y Python</h3>
                     <p style="margin-bottom: 1.5rem;">En este caso abordamos un problema crítico en servidores on-premise y cómo se resolvió aplicando automatización de núcleo para evitar caídas de tráfico y mejorar operaciones de sincronización.</p>
@@ -399,19 +1037,20 @@
             <div class="cert-intro">
                 <p><strong>5 certificaciones Microsoft:</strong> AZ-900 &middot; AI-900 &middot; DP-900 &middot; MS-900 &middot; SC-900</p>
                 <p>AI-900 con puntaje 929/700 (mayo 2026) &middot; Actualmente en preparación: AZ-104, AZ-305, SC-300 y CCNA</p>
+                <div class="logo-row" style="justify-content:center; margin-top:1rem;"><span class="logo-chip"><img src="./assets/logos/logo-azure.svg" alt="Microsoft Azure"></span><span class="logo-chip"><img src="./assets/logos/logo-cisco.svg" alt="Cisco"></span></div>
                 <a href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" class="btn btn-secondary" style="margin-top: 1rem;"><i class='bx bxs-badge-check'></i> Verificar en Credly</a>
             </div>
             <div class="cert-grid">
                 <!-- Certificaciones Microsoft sin PDF en este repositorio: verificadas en Credly -->
-                <a href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" class="cert-card glass-panel">
-                    <i class='bx bxs-file-pdf'></i>
+                <a href="./assets/logos/badge-ai900.png" target="_blank" class="cert-card glass-panel">
+                    <img class="cert-badge" src="./assets/logos/badge-ai900.png" alt="Microsoft Certified: Azure AI Fundamentals — insignia oficial" loading="lazy">
                     <h3>Microsoft AI-900 (Fundamentos de IA en Azure)</h3>
-                    <span class="btn-small">Ver en Credly</span>
+                    <span class="btn-small">Ver insignia</span>
                 </a>
-                <a href="https://www.credly.com/users/jesus-emmanuel-jimenez-carlos" target="_blank" class="cert-card glass-panel">
-                    <i class='bx bxs-file-pdf'></i>
+                <a href="./assets/logos/badge-dp900.png" target="_blank" class="cert-card glass-panel">
+                    <img class="cert-badge" src="./assets/logos/badge-dp900.png" alt="Microsoft Certified: Azure Data Fundamentals — insignia oficial" loading="lazy">
                     <h3>Microsoft DP-900 (Fundamentos de Datos en Azure)</h3>
-                    <span class="btn-small">Ver en Credly</span>
+                    <span class="btn-small">Ver insignia</span>
                 </a>
                 <!-- Certificate cards will be generated by JS -->
             </div>
@@ -441,7 +1080,7 @@
                         <h3 style="margin-top: 1rem;">Teléfono / WhatsApp</h3>
                         <p style="margin-bottom: 0; font-size: 0.95rem;">+52 922 206 3458</p>
                     </a>
-                    <a href="https://www.facebook.com/SolucionesComputacion/" target="_blank" class="project-card glass-panel" style="text-decoration: none; text-align: center; display: flex; flex-direction: column; align-items: center; padding: 2rem;">
+                    <a href="https://www.facebook.com/2223821211213621" target="_blank" class="project-card glass-panel" style="text-decoration: none; text-align: center; display: flex; flex-direction: column; align-items: center; padding: 2rem;">
                         <i class='bx bxl-messenger' style="font-size: 4rem; color: #0084ff;"></i>
                         <h3 style="margin-top: 1rem;">Facebook Messenger</h3>
                         <p style="margin-bottom: 0; font-size: 0.95rem;">Página Soluciones en Computación</p>
@@ -461,6 +1100,28 @@
             <p>&copy; 2026 Jesús Emmanuel Jiménez Carlos. Todos los derechos reservados. &middot; <a href="./assets/CV-Jesus-Emmanuel-Jimenez-Carlos.pdf" download="CV-Jesus-Emmanuel-Jimenez-Carlos.pdf" style="color: var(--accent);">Descargar CV (PDF)</a></p>
         </div>
     </footer>
+
+    <!-- English Language Notification Toast -->
+    <div id="langToast" style="position: fixed; bottom: 30px; right: 30px; background: rgba(0, 44, 92, 0.95); border: 2px solid var(--accent); padding: 1.5rem; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.8); z-index: 1000; max-width: 320px; transform: translateX(150%); transition: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275); color: white; display: flex; flex-direction: column; gap: 0.5rem;">
+        <button onclick="document.getElementById('langToast').style.transform='translateX(150%)'" style="position: absolute; top: 10px; right: 10px; background: transparent; border: none; color: white; cursor: pointer; font-size: 1.5rem;"><i class='bx bx-x'></i></button>
+        <span style="font-weight: 800; color: var(--accent); font-size: 1.1rem; display: flex; align-items: center; gap: 0.4rem;"><i class='bx bx-world'></i> English Available</span>
+        <p style="font-size: 0.95rem; margin: 0; color: var(--text-muted); line-height: 1.5;">¿Prefieres leer en <strong>inglés</strong>? Puedes cambiar el idioma de manera fluida utilizando el botón de arriba a la derecha de la navegación.</p>
+    </div>
+
+    <script>
+        setTimeout(() => {
+            const toast = document.getElementById('langToast');
+            if (toast && !localStorage.getItem('langToastSeen')) {
+                toast.style.transform = 'translateX(0)';
+                // Set memory so it only shows once per user's session
+                localStorage.setItem('langToastSeen', 'true');
+                // Auto hide after 12 seconds
+                setTimeout(() => {
+                    toast.style.transform = 'translateX(150%)';
+                }, 12000);
+            }
+        }, 1500);
+    </script>
 
     <script src="./js/main.js"></script>
 </body>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" role="img" aria-label="CompuCad">
+  <path d="M28 52 Q 150 -6 272 52" fill="none" stroke="#979797" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="272" cy="52" r="8" fill="#F5961A"/>
+  <text x="150" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" letter-spacing="-1" fill="#F5961A">compucad</text>
+</svg>

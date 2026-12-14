@@ -648,3 +648,115 @@ footer p {
         text-align: center;
     }
 }
+
+/* ---- Images & logos enrichment (13 Dec 2026) ---- */
+.timeline-media{position:relative;border-radius:.9rem;overflow:hidden;margin-bottom:1rem;aspect-ratio:16/10;background:#012a56;}
+.timeline-media img{width:100%;height:100%;object-fit:cover;display:block;}
+.timeline-media.logo-tile{background:#f4f7fb;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.45rem;min-height:150px;aspect-ratio:auto;padding:1.25rem;}
+.timeline-media.logo-tile img{width:auto;height:auto;max-width:82%;max-height:110px;object-fit:contain;}
+.timeline-media.logo-tile img.icon-tile-img{max-height:96px;}
+.media-chip{position:absolute;right:.75rem;bottom:.75rem;background:#fff;border-radius:.6rem;padding:.35rem .6rem;display:flex;align-items:center;box-shadow:0 4px 14px rgba(0,0,0,.35);}
+.media-chip img{height:26px;width:auto;max-width:120px;object-fit:contain;}
+.media-caption{font-size:.85rem;color:var(--text-muted);margin:-.35rem 0 1rem;}
+.mono{font-family:'Playfair Display',serif;font-weight:600;font-size:2.6rem;color:var(--accent);line-height:1;}
+.timeline-media.logo-tile .mono,.project-media.logo-strip .mono{color:#002c5c;}
+.mono-text{font-family:'Outfit',sans-serif;font-weight:800;font-size:1.45rem;color:#002c5c;letter-spacing:.04em;}
+.tile-sub{font-size:.9rem;color:#33507a;font-weight:600;}
+.hero-field-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin-top:2rem;max-width:600px;} /* round 7: 8 thumbs = 2 rows of 4 */
+.hero-field-strip figure{margin:0;}
+.hero-field-strip img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:.75rem;border:1px solid var(--border-color);display:block;}
+.hero-field-strip figcaption{font-size:.8rem;color:var(--text-muted);margin-top:.35rem;}
+.logo-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;}
+.logo-chip{background:#fff;border-radius:.6rem;padding:.4rem .7rem;display:inline-flex;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.2);}
+.logo-chip img{height:24px;width:auto;max-width:110px;object-fit:contain;display:block;}
+.skill-logos{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem;}
+.project-media{border-radius:.8rem;overflow:hidden;margin-bottom:.25rem;aspect-ratio:16/9;background:#012a56;}
+.project-media img{width:100%;height:100%;object-fit:cover;display:block;}
+.project-media.logo-strip{background:#f4f7fb;display:flex;align-items:center;justify-content:center;gap:1rem;padding:1rem;min-height:110px;aspect-ratio:auto;}
+.project-media.logo-strip .logo-chip{box-shadow:none;border:1px solid #e2e8f0;}
+.project-media.logo-strip .mono{font-size:2.2rem;}
+.cert-badge{width:110px;height:auto;margin-bottom:1rem;}
+@media (max-width:768px){
+  .hero-field-strip{max-width:100%;}
+  .timeline-media.logo-tile{min-height:120px;}
+  .cert-badge{width:96px;}
+}
+
+/* ---- Language switcher popover + dual-language preview (13 Dec 2026) ---- */
+.lang-content[hidden]{display:none;}
+.lang-switch{position:relative;}
+.lang-info-btn{background:transparent;border:1px solid var(--border-color);color:var(--text-muted);width:1.5rem;height:1.5rem;border-radius:50%;font-size:.85rem;font-weight:800;cursor:pointer;line-height:1;display:inline-flex;align-items:center;justify-content:center;margin-left:.35rem;}
+.lang-info-btn:hover,.lang-info-btn:focus-visible{color:var(--accent);border-color:var(--accent);outline:none;}
+.lang-popover{position:absolute;top:calc(100% + .6rem);right:0;width:min(320px,82vw);background:#fff;color:#002c5c;border-radius:.8rem;box-shadow:0 12px 32px rgba(0,0,0,.45);padding:1rem 1.1rem;display:none;z-index:1200;text-align:left;}
+.lang-popover.open{display:block;}
+.lang-popover p{font-size:.92rem;line-height:1.5;margin:0 0 .5rem;color:#1f3864;}
+.lang-popover p:last-of-type{margin-bottom:0;}
+.lang-popover .lang-popover-close{position:absolute;top:.35rem;right:.55rem;background:none;border:none;font-size:1.2rem;cursor:pointer;color:#33507a;line-height:1;padding:.2rem .4rem;}
+
+/* ---- Profile field-photo strip (13 Dec 2026) ---- */
+.profile-field-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:2.5rem;}
+.profile-field-strip figure{margin:0;}
+.profile-field-strip img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:.75rem;border:1px solid var(--border-color);display:block;}
+.profile-field-strip figcaption{font-size:.85rem;color:var(--text-muted);margin-top:.35rem;}
+
+/* ---- Portfolio carousel (13 Dec 2026) ---- */
+.portfolio{padding:2rem 5% 4rem;}
+.carousel{position:relative;}
+.carousel-viewport{overflow:hidden;border-radius:1rem;touch-action:pan-y;}
+.carousel-track{display:flex;gap:1rem;transition:transform .55s cubic-bezier(.22,.61,.36,1);will-change:transform;}
+.carousel-track.dragging{transition:none;}
+.carousel-slide{position:relative;flex:0 0 min(320px,78vw);background:var(--card-bg);border:1px solid var(--border-color);border-radius:1rem;overflow:hidden;cursor:pointer;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);}
+/* Round 7 (14 Dec 2026): magnifier button — the lightbox (photo zoom) now lives here;
+   a click on the card itself navigates to its destination. */
+.slide-zoom{position:absolute;top:.6rem;right:.6rem;z-index:5;width:2rem;height:2rem;border-radius:50%;border:1px solid rgba(255,255,255,.65);background:rgba(1,42,86,.78);color:#fff;font-size:1rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;}
+.slide-zoom:hover,.slide-zoom:focus-visible{background:var(--accent);color:var(--bg-dark);outline:none;}
+.carousel-slide:hover{border-color:var(--accent);}
+.carousel-media{aspect-ratio:16/10;background:#012a56;overflow:hidden;}
+.carousel-media img{width:100%;height:100%;object-fit:cover;display:block;}
+.carousel-media.logo-strip{background:#f4f7fb;display:flex;align-items:center;justify-content:center;gap:.8rem;padding:1rem;}
+.carousel-slide h3{font-size:1.05rem;margin:.8rem 1rem .25rem;}
+.carousel-slide p{font-size:.9rem;color:var(--text-muted);margin:0 1rem 1rem;line-height:1.45;}
+.carousel-cta{display:inline-block;margin:0 1rem 1rem;color:var(--accent);font-weight:700;font-size:.92rem;text-decoration:underline;text-underline-offset:3px;}
+.carousel-cta:hover{color:var(--accent-hover);}
+/* Round 9: secondary verification link under the card's main action. */
+.carousel-verify{display:block;margin:-.55rem 1rem 1rem;font-size:.8rem;color:var(--text-muted);text-decoration:underline;text-underline-offset:2px;}
+.carousel-verify:hover{color:var(--accent);}
+.carousel-media.logo-strip img.carousel-badge{height:100px;width:auto;max-width:80%;object-fit:contain;}
+.logo-tile-dark{background:#002c5c !important;}
+.logo-chip-dark{background:#002c5c !important;}
+.carousel-subhead{text-align:center;font-size:1.35rem;margin:2.25rem 0 .5rem;}
+.carousel-controls{display:flex;align-items:center;justify-content:center;gap:1rem;margin-top:1.25rem;}
+.carousel-arrow{background:var(--card-bg);border:1px solid var(--border-color);color:var(--text-main);width:2.75rem;height:2.75rem;border-radius:50%;font-size:1.4rem;cursor:pointer;display:flex;align-items:center;justify-content:center;line-height:1;}
+.carousel-arrow:hover{border-color:var(--accent);color:var(--accent);}
+.carousel-count{font-size:.95rem;color:var(--text-muted);min-width:4.5rem;text-align:center;}
+/* Lightbox (built by JS, appended to body) */
+.lightbox{position:fixed;inset:0;background:rgba(0,20,40,.88);display:none;align-items:center;justify-content:center;z-index:2000;padding:1rem;}
+.lightbox.open{display:flex;}
+.lightbox-card{background:#002c5c;border:1px solid var(--border-color);border-radius:1rem;max-width:680px;width:100%;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.6);max-height:92vh;overflow-y:auto;}
+.lightbox-media{aspect-ratio:16/10;background:#012a56;}
+.lightbox-media img{width:100%;height:100%;object-fit:cover;display:block;}
+.lightbox-media.logo-strip{background:#f4f7fb;display:flex;align-items:center;justify-content:center;gap:1rem;padding:1.25rem;}
+.lightbox-body{padding:1.25rem 1.5rem 1.5rem;}
+.lightbox-body h3{font-size:1.35rem;margin-bottom:.5rem;}
+.lightbox-body p{color:var(--text-muted);margin-bottom:1.25rem;}
+.lightbox-close{position:fixed;top:1rem;right:1rem;background:rgba(0,44,92,.9);border:1px solid var(--border-color);color:#fff;width:2.75rem;height:2.75rem;border-radius:50%;font-size:1.5rem;cursor:pointer;z-index:2001;line-height:1;}
+
+/* ---- Academic gallery / pasarela (round 9, 14 Dec 2026): every
+   certificate and academic achievement as a local image, in order.
+   No card depends on an external link or a PDF viewer. */
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem;margin-top:1rem;}
+.gallery-card{position:relative;background:var(--card-bg);border:1px solid var(--border-color);border-radius:1rem;overflow:hidden;cursor:pointer;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);}
+.gallery-card:hover{border-color:var(--accent);}
+.gallery-media{aspect-ratio:4/3;background:#f4f7fb;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:.75rem;}
+.gallery-media img{max-width:100%;max-height:100%;object-fit:contain;display:block;border-radius:.35rem;box-shadow:0 2px 10px rgba(0,0,0,.25);}
+.gallery-media.logo-strip img.carousel-badge{height:120px;width:auto;max-width:80%;object-fit:contain;box-shadow:none;}
+.gallery-card h3{font-size:1.05rem;margin:.8rem 1rem .25rem;line-height:1.3;}
+.gallery-meta{font-size:.85rem;color:var(--accent);font-weight:700;margin:0 1rem .35rem;}
+.gallery-card p.gallery-desc{font-size:.9rem;color:var(--text-muted);margin:0 1rem 1rem;line-height:1.45;}
+.gallery-verify{display:inline-block;margin:0 1rem 1rem;color:var(--accent);font-weight:700;font-size:.85rem;text-decoration:underline;text-underline-offset:3px;}
+.gallery-verify:hover{color:var(--accent-hover);}
+.gallery-card-text .gallery-media{min-height:120px;}
+/* Lightbox showing a whole certificate: contain, never crop. */
+.lightbox-media.cert-view{aspect-ratio:auto;max-height:70vh;background:#f4f7fb;display:flex;align-items:center;justify-content:center;padding:.75rem;}
+.lightbox-media.cert-view img{width:auto;height:auto;max-width:100%;max-height:68vh;object-fit:contain;box-shadow:0 2px 12px rgba(0,0,0,.3);}
+

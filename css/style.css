@@ -368,6 +368,15 @@ body {
     outline-offset: 2px;
 }
 
+/* Round 12 (15 Dec 2026): the hand cursor must show on every clickable
+   academic element and on all of its children — a real-click check found
+   the cursor stayed an arrow on hover even though the elements work. */
+.timeline-item--link, .timeline-item--link *,
+.carousel-slide, .carousel-slide *,
+.gallery-card, .gallery-card * {
+    cursor: pointer;
+}
+
 .timeline-item h3 {
     font-size: 1.4rem;
     color: var(--text-main);

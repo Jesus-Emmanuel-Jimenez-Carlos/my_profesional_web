@@ -206,11 +206,21 @@ function initCarousels() {
         viewport.addEventListener('pointerenter', stopAuto);
         viewport.addEventListener('pointerleave', () => { if (!dragging) startAuto(); });
 
+        // Round 10 (15 Dec 2026): the tap that opens a card is handled on
+        // pointerup, NOT in the slide's click listener. The old code called
+        // setPointerCapture() on pointerdown, and with capture the browser
+        // retargets the tap's click event to the viewport — so the slide's
+        // click listener never fired and a tap on a carousel card did
+        // nothing at all, on phone and on mouse. Capture is gone; the
+        // pointerdown target is remembered instead, and endDrag also runs
+        // from window so a pointerup outside the viewport still ends a drag.
+        let downSlide = null, downOnLink = false;
         viewport.addEventListener('pointerdown', (e) => {
             dragging = true; moved = 0; suppressClick = false;
             startX = e.clientX; baseX = -index * slideStep();
+            downSlide = e.target && e.target.closest ? e.target.closest('.carousel-slide') : null;
+            downOnLink = !!(e.target && e.target.closest && (e.target.closest('a') || e.target.closest('.slide-zoom')));
             track.classList.add('dragging');
-            try { viewport.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
             stopAuto();
         });
         viewport.addEventListener('pointermove', (e) => {
@@ -219,17 +229,29 @@ function initCarousels() {
             if (Math.abs(moved) > 8) suppressClick = true;
             track.style.transform = 'translateX(' + (baseX + moved) + 'px)';
         });
-        function endDrag() {
+        function endDrag(e) {
             if (!dragging) return;
             dragging = false;
             track.classList.remove('dragging');
-            if (Math.abs(moved) > 60) { if (moved > 0) prev(); else next(); }
+            const wasTap = Math.abs(moved) <= 8;
+            if (!wasTap && Math.abs(moved) > 60) { if (moved > 0) prev(); else next(); }
             else apply(true);
-            setTimeout(() => { suppressClick = false; }, 50);
+            if (wasTap && e && e.type === 'pointerup' && downSlide && !downOnLink) {
+                // The native click that follows this pointerup would fire
+                // the slide listener a second time: suppress it.
+                suppressClick = true;
+                setTimeout(() => { suppressClick = false; }, 80);
+                activateSlide(downSlide);
+            } else {
+                setTimeout(() => { suppressClick = false; }, 50);
+            }
+            downSlide = null; downOnLink = false;
             startAuto();
         }
         viewport.addEventListener('pointerup', endDrag);
         viewport.addEventListener('pointercancel', endDrag);
+        window.addEventListener('pointerup', (e) => { if (dragging) endDrag(e); });
+        window.addEventListener('pointercancel', () => { if (dragging) endDrag(); });
 
         // Round 7 (14 Dec 2026): a click anywhere on a slide navigates to
         // its destination — that is what a visitor expects, and the old
@@ -241,13 +263,40 @@ function initCarousels() {
         // Android app viewer may block — a tap on the card body now does
         // exactly what a tap on its visible link does. Falls back to
         // window.open only if the card has no usable CTA anchor.
+        // What a tap / click on a slide does (Round 10: shared by the
+        // pointerup tap path and the click listener, so both do the same).
+        function activateSlide(slide) {
+            // Round 9 (14 Dec 2026): an academic card opens its
+            // certificate in the lightbox (local image), never an
+            // external link — the PDF links broke on his phone.
+            if (carousel.classList.contains('carousel-logros')) {
+                openPortfolioLightbox(slide);
+                return;
+            }
+            const href = slide.getAttribute('data-href');
+            if (!href) return;
+            const resolved = (window.__ASSETS && window.__ASSETS[href]) ? window.__ASSETS[href] : href;
+            if (resolved.charAt(0) === '#') {
+                const target = document.querySelector(resolved);
+                if (target) target.scrollIntoView({ behavior: 'smooth' });
+                return;
+            }
+            const cta = slide.querySelector('a.carousel-cta');
+            const ctaHref = cta && cta.getAttribute('href');
+            if (cta && ctaHref && ctaHref !== '#') {
+                cta.click();
+                return;
+            }
+            window.open(resolved, '_blank', 'noopener');
+        }
+
         slides.forEach(slide => {
             if (!slide.querySelector('.slide-zoom')) {
                 const zoom = document.createElement('button');
                 zoom.type = 'button';
                 zoom.className = 'slide-zoom';
                 zoom.setAttribute('aria-label', document.documentElement.lang === 'es' ? 'Ampliar foto' : 'Enlarge photo');
-                zoom.textContent = '\u2922';
+                zoom.textContent = '⤢';
                 zoom.addEventListener('click', (e) => {
                     e.stopPropagation();
                     if (suppressClick || dragging) return;
@@ -261,28 +310,7 @@ function initCarousels() {
                     return;
                 }
                 if (suppressClick || dragging) return;
-                // Round 9 (14 Dec 2026): an academic card opens its
-                // certificate in the lightbox (local image), never an
-                // external link — the PDF links broke on his phone.
-                if (carousel.classList.contains('carousel-logros')) {
-                    openPortfolioLightbox(slide);
-                    return;
-                }
-                const href = slide.getAttribute('data-href');
-                if (!href) return;
-                const resolved = (window.__ASSETS && window.__ASSETS[href]) ? window.__ASSETS[href] : href;
-                if (resolved.charAt(0) === '#') {
-                    const target = document.querySelector(resolved);
-                    if (target) target.scrollIntoView({ behavior: 'smooth' });
-                    return;
-                }
-                const cta = slide.querySelector('a.carousel-cta');
-                const ctaHref = cta && cta.getAttribute('href');
-                if (cta && ctaHref && ctaHref !== '#') {
-                    cta.click();
-                    return;
-                }
-                window.open(resolved, '_blank', 'noopener');
+                activateSlide(slide);
             });
         });
 
@@ -338,8 +366,17 @@ function openPortfolioLightbox(slide) {
     const full = slide.getAttribute('data-full');
     if (full) {
         const resolvedFull = (window.__ASSETS && window.__ASSETS[full]) ? window.__ASSETS[full] : full;
-        const fullImg = mediaBox.querySelector('img');
-        if (fullImg) fullImg.src = resolvedFull;
+        let fullImg = mediaBox.querySelector('img');
+        if (!fullImg) {
+            // Round 10: cards whose media is a text chip (BigSchool,
+            // LinkedIn, YouTube) have no <img> to swap — the old code
+            // left the lightbox media empty. Show the certificate.
+            mediaBox.innerHTML = '';
+            fullImg = document.createElement('img');
+            fullImg.alt = title ? title.textContent : '';
+            mediaBox.appendChild(fullImg);
+        }
+        fullImg.src = resolvedFull;
         mediaBox.classList.add('cert-view');
     }
     lb.querySelector('h3').textContent = title ? title.textContent : '';

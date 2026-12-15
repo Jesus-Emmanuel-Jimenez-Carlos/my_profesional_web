@@ -347,9 +347,25 @@ body {
     box-shadow: 0 0 10px var(--accent);
 }
 
-.timeline-item:hover {
+/* Round 10 (15 Dec 2026): only timeline items that actually link somewhere
+   show the hover affordance (hand cursor + shift). Plain trajectory entries
+   are not links and must not invite a tap. */
+.timeline-item--link {
+    cursor: pointer;
+}
+.timeline-item--link:hover {
     transform: translateX(10px);
     border-color: var(--accent);
+}
+.timeline-link {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    border-radius: inherit;
+}
+.timeline-link:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
 }
 
 .timeline-item h3 {
